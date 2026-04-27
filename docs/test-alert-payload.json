@@ -1,0 +1,12 @@
+{
+  "rule": {
+    "level": 10,
+    "description": "SSH brute force"
+  },
+  "agent": {
+    "name": "server1"
+  },
+  "data": {
+    "srcip": "45.33.32.156"
+  }
+}
